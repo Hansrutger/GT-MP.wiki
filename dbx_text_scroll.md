@@ -25,7 +25,7 @@ API.triggerClientEvent(Client player, string dialog_type, string function,
 
 ### Return Values
 When the player has clicked on any of the buttons it will trigger a server event by the eventName that you gave above in the parameter "function".
-- **int button_clicked: return value is which button was clicked (0 minimum and 2 maximum).
+- **int button_clicked**: return value is which button was clicked (0 minimum and 2 maximum)
 
 
 ### Example
