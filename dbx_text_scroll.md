@@ -25,7 +25,7 @@ API.triggerClientEvent(Client player, string dialog_type, string function,
 ### Example
 Result is displayed in the picture above.
 ```csharp
-API.shared.triggerClientEvent(player, "dbx_text_scroll", "my_function", "My fancy title",
+API.triggerClientEvent(player, "dbx_text_scroll", "my_function", "My fancy title",
     "My text that is not too long but still average or well it's below 99 characters but wait it's not 9",
     3, "Button 1!", "Button 2?", "Button 3...",
     "1",
