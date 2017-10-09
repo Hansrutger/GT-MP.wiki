@@ -4,6 +4,14 @@
 ![](https://i.imgur.com/bAboJDG.png)
 
 ### General Function Structure
+Direct from function provided by DBXHandler.cs
+```csharp
+DBXHandler.ShowDialog(Client player, string dialog_type, string function,
+  string title, string text, int buttons, string buttonName1, string buttonNameN,
+  string textfieldTxt1, string textfieldTxtN);
+```
+
+Alternatively direct event calling
 ```csharp
 API.triggerClientEvent(Client player, string dialog_type, string function,
   string title, string text, int buttons, string buttonName1, string buttonNameN,
