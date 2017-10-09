@@ -1,4 +1,4 @@
 - Dialog Boxes (DBX)
   - [Setup](Setup)
   - [Types](Types)
-  - g
+  - [dbx_text_scroll][Type: dbx_text_scroll]
