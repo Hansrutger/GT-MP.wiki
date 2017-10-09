@@ -22,6 +22,12 @@ API.triggerClientEvent(Client player, string dialog_type, string function,
 - **string textfieldTxt1**: the text of the first textfield in the scrollbar box
 - **string textfieldTxtN**: the text of the N-th textfield in the scrollbar box
 
+
+### Return Values
+When the player has clicked on any of the buttons it will trigger a server event by the eventName that you gave above in the parameter "function".
+- **int button_clicked: return value is which button was clicked (0 minimum and 2 maximum).
+
+
 ### Example
 Result is displayed in the picture above.
 ```csharp
