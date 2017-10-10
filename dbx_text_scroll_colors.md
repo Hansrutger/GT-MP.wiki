@@ -15,7 +15,7 @@ If you want a default value to be set, from the server-side, it is recommended t
 ```csharp
 public SomeClass()
 {
-   API.onPlayerFinishedDownload += OnPlayerFinishDownload;
+   API.onPlayerFinishedDownload += OnPlayerFinishedDownload;
 }
 
 public void OnPlayerFinishedDownload(Client player)
