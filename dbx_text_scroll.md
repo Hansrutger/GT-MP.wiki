@@ -39,19 +39,38 @@ When the player has clicked on any of the buttons it will trigger a server event
 ### Example
 Result is displayed in the picture above.
 ```csharp
-API.triggerClientEvent(player, "dbx_text_scroll", "my_function", "My fancy title",
-    "My text that is not too long but still average or well it's below 99 characters but wait it's not 9",
-    3, "Button 1!", "Button 2?", "Button 3...",
-    "1",
-    "2",
-    "3",
-    "4",
-    "5",
-    "6",
-    "7",
-    "8",
-    "9",
-    "10",
-    "11"
-); 
+
+public SomeClass()
+{
+   API.onClientEventTrigger += OnClientEventTrigger;
+}
+
+public void SomeFunction(Client player)
+{
+   DBXHandler.ShowDialog(Client player, "dbx_text_scroll", "my_function", "My fancy title",
+      "My text that is not too long but still average or well it's below 99 characters but wait it's not 9",
+      3, "Button 1!", "Button 2?", "Button 3...",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+   );
+}
+
+public void OnClientEventTrigger(Client player, string eventName, params object[] args)
+{
+   if (eventName == "my_function")
+   {
+      // This will return which button was clicked. Since above in ShowDialog(),
+      // then it will return either 0, 1, or 2 depending on which was clicked
+      int button_clicked = Convert.ToInt32(args[0]);
+   }
+}
 ```
