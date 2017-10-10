@@ -69,7 +69,8 @@ public void OnClientEventTrigger(Client player, string eventName, params object[
    if (eventName == "my_function")
    {
       // This will return which button was clicked. Since above in ShowDialog(),
-      // then it will return either 0, 1, or 2 depending on which was clicked
+      // we declared 3 buttons to be displayed, then it will return either 
+      // 0, 1, or 2 depending on which button was clicked
       int button_clicked = Convert.ToInt32(args[0]);
    }
 }
