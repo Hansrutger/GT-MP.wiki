@@ -1,7 +1,7 @@
 ## dbx_text_input
 
 ### Preview
-![](https://i.imgur.com/EMsmgw5.png)
+![](https://i.imgur.com/Mv6H4d9.png)
 
 ### General Function Structure
 Direct from function provided by DBXHandler.cs
