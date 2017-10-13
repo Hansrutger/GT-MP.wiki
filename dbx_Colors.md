@@ -13,6 +13,7 @@ SetColorTextInput_ButtonBackground(Client player, int r, int g, int b, int a)
 ```
 
 ### Coloring 'dbx_text_scroll'
+```csharp
 SetColorTextScroll_Background(Client player, int r, int g, int b, int a)
 SetColorTextScroll_Title(Client player, int r, int g, int b, int a)
 SetColorTextScroll_Text(Client player, int r, int g, int b, int a)
@@ -20,8 +21,10 @@ SetColorTextScroll_ScrollArrow(Client player, int r, int g, int b, int a)
 SetColorTextScroll_Textfields(Client player, int r, int g, int b, int a)
 SetColorTextScroll_ButtonText(Client player, int r, int g, int b, int a)
 SetColorTextScroll_ButtonBackground(Client player, int r, int g, int b, int a)
+```
 
 ### Coloring 'dbx_option_dropdown'
+```csharp
 SetColorOptionDropdown_Background(Client player, int r, int g, int b, int a)
 SetColorOptionDropdown_Title(Client player, int r, int g, int b, int a)
 SetColorOptionDropdown_Text(Client player, int r, int g, int b, int a)
@@ -29,8 +32,10 @@ SetColorOptionDropdown_ScrollArrow(Client player, int r, int g, int b, int a)
 SetColorOptionDropdown_Textfields(Client player, int r, int g, int b, int a)
 SetColorOptionDropdown_ButtonText(Client player, int r, int g, int b, int a)
 SetColorOptionDropdown_ButtonBackground(Client player, int r, int g, int b, int a)
+```
 
 ### Coloring 'dbx_option_scroll'
+```csharp
 SetColorOptionScroll_Background(Client player, int r, int g, int b, int a)
 SetColorOptionScroll_Title(Client player, int r, int g, int b, int a)
 SetColorOptionScroll_Text(Client player, int r, int g, int b, int a)
@@ -38,3 +43,4 @@ SetColorOptionScroll_ScrollArrow(Client player, int r, int g, int b, int a)
 SetColorOptionScroll_Textfields(Client player, int r, int g, int b, int a)
 SetColorOptionScroll_ButtonText(Client player, int r, int g, int b, int a)
 SetColorOptionScroll_ButtonBackground(Client player, int r, int g, int b, int a)
+```
