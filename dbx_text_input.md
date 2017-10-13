@@ -33,6 +33,7 @@ API.triggerClientEvent(Client player, string dialog_type, string function,
 ### Return Values
 When the player has clicked on any of the buttons it will trigger a server event by the eventName that you gave above in the parameter "function".
 - **int button_clicked**: return value is which button was clicked (0 minimum and 2 maximum)
+- **string input_text**: return string of which was inputted by the client
 
 
 ### Example
@@ -60,6 +61,9 @@ public void OnClientEventTrigger(Client player, string eventName, params object[
       // we declared 3 buttons to be displayed, then it will return either 
       // 0, 1, or 2 depending on which button was clicked
       int button_clicked = Convert.ToInt32(args[0]);
+      
+      // This will return the string that was inputted into the input box
+      string input_text = args[1].ToString();
    }
 }
 ```
