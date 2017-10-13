@@ -2,20 +2,21 @@
 
 ### Preview
 ![](https://i.imgur.com/Mv6H4d9.png)
+![](https://i.imgur.com/X7YE4zR.png)
 
 ### General Function Structure
 Direct from function provided by DBXHandler.cs
 ```csharp
 DBXHandler.ShowDialog(Client player, string dialog_type, string function,
   string title, string text, int buttons, string buttonName1, string buttonNameN,
-  bool censored_input);
+  bool censored_input, string errorLabel);
 ```
 
 Alternatively direct event calling
 ```csharp
 API.triggerClientEvent(Client player, string dialog_type, string function,
   string title, string text, int buttons, string buttonName1, string buttonNameN,
-  bool censored_input);
+  bool censored_input, string errorLabel);
 ```
 
 ### Parameter Explanation
@@ -27,7 +28,8 @@ API.triggerClientEvent(Client player, string dialog_type, string function,
 - **int buttons**: to tell how many buttons you wish to have (minimum 1, maximum 3)
 - **string buttonName1**: the button text of the first button
 - **string buttonNameN**: the button text of the N-th button
-- **bool censored_input**: by default this is set to false, if set to true it will censor the input (good for passwords)
+- **bool censored_input** (optional): by default this is set to false, if set to true it will censor the input (good for passwords)
+- **string errorLabel** (optional): by default this will be empty, if you set it to something it will display a red text under the input field
 
 
 ### Return Values
